@@ -1,17 +1,17 @@
 <div align="center">
 
   <!-- Header Banner Dinâmico -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,20&height=200&section=header&text=Erick%20Santana&fontSize=42&fontColor=ffffff&animation=fadeIn&subtext=Full%20Stack%20Software%20Developer&subfontSize=18&subfontColor=dbeafe" width="100%" alt="Header Banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,11,20&height=200&section=header&text=Erick%20Santana&fontSize=42&fontColor=ffffff&animation=fadeIn&subtext=Estudante%20de%20Engenharia%20de%20Software&subfontSize=18&subfontColor=dbeafe" width="100%" alt="Header Banner"/>
 
   <!-- Efeito de Digitação Animado -->
   <a href="https://github.com/ErickSantana10">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Ol%C3%A1%2C+seja+bem-vindo(a)!+%F0%9F%91%8B;Desenvolvedor+Software+%2F+Full+Stack+%F0%9F%9A%80;Construindo+solu%C3%A7%C3%B5es+modernas+com+c%C3%B3digo+limpo;TypeScript+%E2%80%A2+React+%E2%80%A2+Node.js+%E2%80%A2+SQL" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Ol%C3%A1%2C+seja+bem-vindo(a)!+%F0%9F%91%8B;Estudante+de+Engenharia+de+Software+%F0%9F%9A%80;Construindo+solu%C3%A7%C3%B5es+modernas+com+c%C3%B3digo+limpo;TypeScript+%E2%80%A2+React+%E2%80%A2+Node.js+%E2%80%A2+SQL" alt="Typing SVG" />
   </a>
 
   <br/><br/>
 
   <!-- Redes Sociais & Contato -->
-  <a href="https://www.linkedin.com/in/erick-santana" target="_blank">
+  <a href="https://www.linkedin.com/in/erick-santana-ab1a8a278/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   &nbsp;
@@ -32,7 +32,7 @@
 ```javascript
 const erick = {
   pronouns: "Ele/Dele",
-  role: "Full Stack Developer",
+  role: "Estudante de Engenharia de Software e desenvolvedor",
   code: ["TypeScript", "JavaScript", "React", "Node.js", "SQL"],
   architecture: ["Clean Code", "REST APIs", "Component Architecture"],
   currentFocus: "Aplicações web escaláveis e experiências de usuário fluidas",
